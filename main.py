@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""Eight Arms, One Ramen Pot - a square illustration rendered with stdlib only."""
+"""Eight Arms, One Ramen Pot - a square illustration rendered with stdlib only.
+
+An octopus chef in a hachimaki runs the whole ramen counter at once:
+ringing the bell, wiping sweat, lifting noodles, sprinkling green
+onions, stirring the stock pot, holding a bowl, pouring broth, and
+serving a very patient cat customer.
+"""
 import math, os, struct, zlib
 
 W = H = 1024
